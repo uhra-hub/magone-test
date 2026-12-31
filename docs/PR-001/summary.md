@@ -1,0 +1,1 @@
+This guide outlines how new team members should write bug descriptions and attach screenshots. It also clarifies who reviews the submitted bug reports.
