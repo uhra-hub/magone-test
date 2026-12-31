@@ -1,0 +1,3 @@
+- [ ] Use the date first
+- [ ] Include the client name second
+- [ ] Add the version number last
