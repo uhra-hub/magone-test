@@ -1,0 +1,3 @@
+- [ ] Write what happened, what was expected, and the steps to reproduce.
+- [ ] Include a screenshot showing the issue and relevant errors.
+- [ ] Identify who checks and reviews the bug report.
