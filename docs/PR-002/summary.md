@@ -1,0 +1,1 @@
+This guide outlines the standard file naming convention using dates, client names, and version numbers. It ensures consistent organization for all documents.
